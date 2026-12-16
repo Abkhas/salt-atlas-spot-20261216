@@ -22,5 +22,9 @@ no two charts alike.
 
 Play: open `game/index.html` in desktop Chrome. Click either chart to mark
 a slip · H UV lamp · Z loupe · C codex · G atlas wall · N next chart · P pause.
+A found slip scores by how fast the chart was read, and the streak multiplier
+rewards consecutive finds without a wrong click.
 
 MIT licensed. Original art, names and code; no assets, no network.
+The atlas wall (G) lists all 864 charts by folio, so any chart can be
+replayed directly from its folio and number.
